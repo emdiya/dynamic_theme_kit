@@ -1,0 +1,18 @@
+{
+  "id": "khmer_new_year_2026",
+  "name": "Khmer New Year 2026",
+  "version": 1,
+  "colors": {
+    "primary": "#D61C4E",
+    "background": "#FFFFFF",
+    "textPrimary": "#111827"
+  },
+  "assets": {
+    "homeBackground": "backgrounds/home_bg.webp"
+  },
+  "icons": {
+    "home": "icons/home.png",
+    "transfer": "icons/transfer.png",
+    "scan": "icons/scan.png"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "water_festival_2026",
+  "name": "Water Festival 2026",
+  "version": 1,
+  "colors": {
+    "primary": "#0EA5E9",
+    "background": "#0B1220",
+    "textPrimary": "#E5E7EB"
+  },
+  "assets": {
+    "homeBackground": "backgrounds/home_bg.webp"
+  },
+  "icons": {
+    "home": "icons/home.png",
+    "transfer": "icons/transfer.png",
+    "scan": "icons/scan.png"
+  }
+}
