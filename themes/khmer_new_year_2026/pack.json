@@ -8,11 +8,13 @@
     "textPrimary": "#111827"
   },
   "assets": {
-    "homeBackground": "backgrounds/home_bg.webp"
+    "homeBackground": "backgrounds/background.png",
+    "preview": "backgrounds/preview.png",
+    "thumbnail": "backgrounds/thumbnail.png"
   },
   "icons": {
-    "home": "icons/home.png",
-    "transfer": "icons/transfer.png",
-    "scan": "icons/scan.png"
+    "angkor": "icons/angkor_master.png",
+    "lotus": "icons/lotus_master.png",
+    "water": "icons/water_master.png"
   }
 }

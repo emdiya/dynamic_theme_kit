@@ -1,14 +1,32 @@
 [
   {
+    "id": "khmer_chinese_new_year_2026",
+    "name": "Khmer Chinese New Year 2026",
+    "version": 1,
+    "preview": "khmer_chinese_new_year_2026/backgrounds/preview.png"
+  },
+  {
     "id": "khmer_new_year_2026",
     "name": "Khmer New Year 2026",
     "version": 1,
-    "preview": "khmer_new_year_2026/preview.png"
+    "preview": "khmer_new_year_2026/backgrounds/preview.png"
+  },
+  {
+    "id": "pchum_ben_day",
+    "name": "Pchum Ben Day",
+    "version": 1,
+    "preview": "pchum_ben_day/backgrounds/preview.png"
+  },
+  {
+    "id": "tukata_khmer_cartoon",
+    "name": "Tukata Khmer Cartoon",
+    "version": 1,
+    "preview": "tukata_khmer_cartoon/backgrounds/preview.png"
   },
   {
     "id": "water_festival_2026",
     "name": "Water Festival 2026",
     "version": 1,
-    "preview": "water_festival_2026/preview.png"
+    "preview": "water_festival_2026/backgrounds/preview.png"
   }
 ]

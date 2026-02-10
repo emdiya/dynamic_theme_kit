@@ -1,0 +1,20 @@
+{
+  "id": "khmer_chinese_new_year_2026",
+  "name": "Khmer Chinese New Year 2026",
+  "version": 1,
+  "colors": {
+    "primary": "#D97706",
+    "background": "#FFFFFF",
+    "textPrimary": "#111827"
+  },
+  "assets": {
+    "homeBackground": "backgrounds/background.png",
+    "preview": "backgrounds/preview.png",
+    "thumbnail": "backgrounds/thumbnail.png"
+  },
+  "icons": {
+    "coin": "icons/coin.png",
+    "dragon": "icons/dragon.png",
+    "lantern": "icons/lantern.png"
+  }
+}

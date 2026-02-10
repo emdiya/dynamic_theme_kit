@@ -1,0 +1,20 @@
+{
+  "id": "pchum_ben_day",
+  "name": "Pchum Ben Day",
+  "version": 1,
+  "colors": {
+    "primary": "#7C3AED",
+    "background": "#FFFFFF",
+    "textPrimary": "#111827"
+  },
+  "assets": {
+    "homeBackground": "backgrounds/background.png",
+    "preview": "backgrounds/preview.png",
+    "thumbnail": "backgrounds/thumbnail.png"
+  },
+  "icons": {
+    "incense": "icons/incense_master.png",
+    "offering": "icons/offering_master.png",
+    "pagoda": "icons/pagoda_master.png"
+  }
+}
